@@ -400,8 +400,8 @@
     "positions": ["DFC","MCD","MC"]
   },
   {
-    "tipo": "sanse",
-    "dorsal": 26,
+    "tipo": "dual",
+    "dorsal": 30,
     "dorsal2": 7,
     "name": "Díaz",
     "fullname": "Dani Díaz",
